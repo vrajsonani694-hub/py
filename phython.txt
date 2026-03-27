@@ -1,0 +1,163 @@
+1. Program to find value of PI
+
+import math
+
+pi_value = math.pi
+print("Value of PI =", pi_value)
+
+
+
+2. Verify identity sin²θ + cos²θ = 1
+
+import math
+
+angle = float(input("Enter angle in degree: "))
+
+radian = math.radians(angle)
+
+result = (math.sin(radian))**2 + (math.cos(radian))**2
+
+print("Result =", result)
+
+
+3. Print sine values from 0° to 90°
+
+
+import math
+
+for angle in range(0, 91):
+    radian = math.radians(angle)
+    print("sin(", angle, ") =", math.sin(radian))
+
+
+4. Area of circle (Sulba Sutra approximation)
+
+radius = float(input("Enter radius: "))
+
+area = 3.088 * radius * radius
+
+print("Area of circle =", area)
+
+
+5. Area of triangle
+
+base = float(input("Enter base: "))
+height = float(input("Enter height: "))
+
+area = 0.5 * base * height
+
+print("Area of triangle =", area)
+
+
+
+6. Area of cyclic quadrilateral (Brahmagupta formula)
+import math
+
+a = float(input("Enter side a: "))
+b = float(input("Enter side b: "))
+c = float(input("Enter side c: "))
+d = float(input("Enter side d: "))
+
+s = (a + b + c + d) / 2
+
+area = math.sqrt((s-a)*(s-b)*(s-c)*(s-d))
+
+print("Area =", area)
+
+
+7. Multiplication using Yavadunam method (97 × 104)
+
+a = 97
+b = 104
+base = 100
+
+x = a - base
+y = b - base
+
+result = base * (a + y) + (x * y)
+
+print("Result =", result)
+
+
+8. Expand (x + 5)(x + 7)
+
+import sympy as sp
+
+x = sp.symbols('x')
+
+expression = (x + 5) * (x + 7)
+
+print("Expansion =", sp.expand(expression))
+
+
+
+
+
+9. Expand (x + 6 + 1)²
+
+import sympy as sp
+
+x = sp.symbols('x')
+
+expression = (x + 6 + 1)**2
+
+print("Expansion =", sp.expand(expression))
+
+
+10. Find remainder of 1345 ÷ 7
+
+number = 1345
+divisor = 7
+
+remainder = number % divisor
+
+print("Remainder =", remainder)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
